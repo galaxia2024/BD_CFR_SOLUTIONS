@@ -1,60 +1,49 @@
-# BD_cfr
+# BD_CFR_SOLUTIONS — Sistema de inteligencia de negocios para CFR Business & Solutions E.I.R.L.
 
-Experimento comparativo del proyecto de tesis *Implementación de un sistema de inteligencia de
-negocios basado en procesos ETL y análisis predictivo de regresión lineal múltiple para la gestión
-de la información operativa de TI en la empresa CFR Business & Solutions E.I.R.L.*
+Paquete reproducible de la tesis. Usa los registros reales de la BD CFR (octubre de 2023 a septiembre de 2026),
+exportados a CSV **sin datos personales** (sin nombres, RUC, direcciones, teléfonos, correos ni género).
 
-**Los datos son sintéticos.** Se generan con la estructura de la base de datos de la empresa,
-pero no son registros reales. Ver `PROTOCOLO.md`.
+## Contenido
+| Ruta | Descripción |
+|---|---|
+| `PROTOCOLO.md` | Protocolo del experimento (se conserva del repositorio anterior). |
+| `DESVIACIONES.md` | Cambios respecto del protocolo; la versión 3 reemplaza los datos simulados por los de la BD CFR. |
+| `datos/originales/` | tickets, clientes, consultores, modulos, proyectos y dim_sla en CSV, sin limpiar y sin datos personales. |
+| `datos/procesados/` | `tickets_limpios.csv` y `dataset_modulo_mes.csv`. |
+| `preparar_datos.py` | Exporta la BD (Excel) a CSV sin datos personales; solo la investigadora lo ejecuta. |
+| `etl_limpieza.py` | Tres reglas de limpieza equivalentes a la capa de staging del ETL. |
+| `experimento.py` | Conjunto módulo-mes, línea base, regresión simple, múltiple y Ridge; métricas, VIF, selección de λ y tiempos. |
+| `contraste_hipotesis.py` | Contraste preliminar de HE1 y HE2. |
+| `resultados/` | Salidas del experimento (métricas, coeficientes, VIF, predicciones, contraste, bitácora de limpieza y registro de ejecuciones). |
+| `sql/` | `ddl_dw_cfr_bi.sql`, `etl_procedimientos.sql`, `etl_nocturno.bat` y `verificacion_etl.sql` (almacén DW_CFR_BI y ETL en T-SQL). |
+| `prototipo/` | Prototipo web de verificación (Flask): P-01 Proyección de demanda, P-02 Cumplimiento del SLA y P-03 Ejecuciones y cargas. |
+| `pruebas/` | Pruebas automatizadas (PU unitarias, PR de regresión y PE de extremo a extremo con Playwright). |
+| `capturas/` | Capturas de las tres pantallas del prototipo (Figuras 26 a 28). |
+| `uml/`, `uml_png/` | Diagramas en PlantUML y sus imágenes. Se actualizaron `16_clases_diseno.puml`, `17_maquina_estados_ticket.puml` y `19_modelo_fisico_dw.puml`; los demás se conservan del repositorio anterior. |
+| `historial_v1/`, `historial_v2/` | Versiones con datos simulados, conservadas solo para trazabilidad. |
 
-## Requisitos
-Python 3.10 o superior, NumPy, pandas y SciPy (`pip install numpy pandas scipy`).
-Para el prototipo y las pruebas: `pip install flask pytest pytest-playwright` y luego `python -m playwright install chromium`.
-
-## Ejecución (en este orden)
+## Orden de ejecución
 ```
-python generador_cfr.py   # crea datos/originales/ con la semilla 2026
-python etl_limpieza.py    # crea datos/procesados/tickets_limpios.csv
-python experimento.py     # ajusta y evalúa; escribe resultados/
-python contraste_hipotesis.py  # contrasta H1 y H2 (definido después del protocolo)
+python etl_limpieza.py
+python experimento.py
+python contraste_hipotesis.py
 ```
-Con la misma semilla, las métricas de error se repiten exactamente en cualquier equipo.
-Los tiempos de `resultados/tiempos_nucleo.csv` dependen del equipo.
-Cada ejecución agrega una fila a `resultados/registro_ejecuciones.csv`.
+Requiere Python 3 y las bibliotecas de `requirements.txt` (`pip install -r requirements.txt`).
 
-## Diagramas UML (carpeta `uml/`)
-Los 21 diagramas del proyecto están escritos en PlantUML (`*.puml`) con el estilo común
-`estilo_rose.iuml`, inspirado en IBM Rational Rose. Las imágenes ya generadas están en `uml_png/`.
-Para regenerarlas: `java -jar plantuml.jar -tpng -o ../uml_png uml/*.puml` (requiere Java y Graphviz).
+## Prototipo y pruebas
+```
+python prototipo/app.py                                   # abre http://127.0.0.1:5000
+playwright install chromium                               # una sola vez, para las pruebas de extremo a extremo
+python -m pytest pruebas --junitxml=pruebas/reporte_pruebas.xml
+```
+Las pruebas PE usan identificadores estables de la página y esperas sobre el estado de la pantalla.
 
-## Base de datos (carpeta `sql/`)
-`ddl_dw_cfr_bi.sql` crea la base `DW_CFR_BI` con los esquemas `stg` y `dw`, las dimensiones,
-`Fact_Tickets`, `Fact_Demanda_Modulo_Mes`, `Ejecucion_Modelo`, `Prediccion_Modulo_Mes`,
-`Log_Carga` y la vista `vw_Demanda_Modulo_Mes`. Es el mismo script del apartado 5.2 del proyecto.
+## Resultados con la BD CFR
+- Limpieza: 3,400 filas, 20 duplicados, 0 cierres inválidos, 0 prioridades vacías, 3,380 tickets limpios.
+- 684 casos módulo-mes (551 de entrenamiento y 133 de prueba).
+- RLM: β = (−3.2087; 0.5857; −0.0934; 0.1759); RMSE de prueba 2.7431 y MAE 2.2312; línea base con RMSE 3.7097.
+- Ridge (λ = 0.01): mismas métricas que la RLM. HE2: t = 5.115; p unilateral = 5.4e-07.
 
-`etl_procedimientos.sql` contiene los procedimientos del ETL nocturno (`usp_etl_extraer`, `usp_etl_limpiar`,
-`usp_etl_cargar`, `usp_etl_demanda_modulo_mes` y el orquestador `usp_etl_nocturno`). `etl_nocturno.bat` lo
-ejecuta con `sqlcmd`; se programa a las 23:00 en el Programador de tareas de Windows (SQL Server Express no
-tiene Agente SQL Server). Orden: primero `ddl_dw_cfr_bi.sql`, luego `etl_procedimientos.sql`.
-
-## Prototipo web de verificación (carpeta `prototipo/`)
-Power BI es la herramienta de producción. El prototipo replica sus medidas principales para poder probarlas:
-```
-python prototipo/app.py      # abre http://127.0.0.1:5000
-```
-Pantallas: P-01 Proyección de demanda, P-02 Cumplimiento del SLA y P-03 Ejecuciones y cargas.
-Las capturas usadas en el documento están en `capturas_prototipo/`.
-
-## Pruebas automatizadas (carpeta `pruebas/`)
-```
-python -m pytest pruebas -v --junitxml=pruebas/reporte_pruebas.xml
-```
-Unitarias de la API (PU-01 a PU-10), regresión contra las métricas doradas (PR-01 a PR-06) y de extremo a
-extremo con Playwright (PE-01 a PE-06): 28 ejecuciones. Requiere haber ejecutado antes los cuatro scripts.
-
-## Evaluación económica (carpeta `evaluacion_economica/`)
-```
-python evaluacion_economica/calculo.py
-```
-Reproduce el flujo de caja a tres años, el VAN, la TIR, la relación B/C, el periodo de recuperación y el
-análisis de sensibilidad del Capítulo VI. Los parámetros y sus fuentes están al inicio del script.
+## Notas
+- `resultados/tiempos_nucleo.csv` y `resultados/registro_ejecuciones.csv` dependen del equipo y del momento; se reescriben al ejecutar `experimento.py`.
+- No se publica el archivo Excel de la BD (compromiso de confidencialidad con la empresa).

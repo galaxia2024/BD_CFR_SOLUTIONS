@@ -1,0 +1,4 @@
+candidato,mediana_ms
+A. Regresión lineal simple,0.02885699999666258
+B. Regresión lineal múltiple,0.024038999995923405
+C. Regresión Ridge (λ = 0.01),0.02989800000108289

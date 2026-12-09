@@ -1,0 +1,685 @@
+t,periodo,id_modulo,modulo,y,x1,x2,x3
+1,2023-10,1,SAP B1 - Finanzas,2,5,0,5
+1,2023-10,2,SAP B1 - Compras,1,5,0,4
+1,2023-10,3,SAP B1 - Ventas,0,5,0,4
+1,2023-10,4,SAP B1 - Inventario y almacenes,3,5,0,5
+1,2023-10,5,SAP B1 - Producción,6,5,0,4
+1,2023-10,6,SAP B1 - Socios de negocio,1,5,0,3
+1,2023-10,7,SAP B1 - Bancos y conciliaciones,1,5,0,3
+1,2023-10,8,SAP B1 - Servicio y contratos,2,5,0,2
+1,2023-10,9,SAP HANA - Administración de BD,0,5,0,5
+1,2023-10,10,SAP HANA - Consultas y rendimiento,0,5,0,4
+1,2023-10,11,Odoo - Ventas,1,5,0,4
+1,2023-10,12,Odoo - Compras,2,5,0,3
+1,2023-10,13,Odoo - Inventario,0,5,0,4
+1,2023-10,14,Odoo - Contabilidad,2,5,0,4
+1,2023-10,15,Odoo - Fabricación,0,5,0,3
+1,2023-10,16,BI - Power BI,1,5,0,4
+1,2023-10,17,Reportes - Crystal Reports,2,5,0,2
+1,2023-10,18,Localización - Facturación electrónica,0,5,0,5
+1,2023-10,19,Integraciones - API y servicios,1,5,0,4
+2,2023-11,1,SAP B1 - Finanzas,0,6,0,5
+2,2023-11,2,SAP B1 - Compras,1,6,0,4
+2,2023-11,3,SAP B1 - Ventas,2,6,0,4
+2,2023-11,4,SAP B1 - Inventario y almacenes,1,6,0,5
+2,2023-11,5,SAP B1 - Producción,0,6,0,4
+2,2023-11,6,SAP B1 - Socios de negocio,1,6,0,3
+2,2023-11,7,SAP B1 - Bancos y conciliaciones,1,6,0,3
+2,2023-11,8,SAP B1 - Servicio y contratos,0,6,0,2
+2,2023-11,9,SAP HANA - Administración de BD,1,6,0,5
+2,2023-11,10,SAP HANA - Consultas y rendimiento,1,6,0,4
+2,2023-11,11,Odoo - Ventas,1,6,0,4
+2,2023-11,12,Odoo - Compras,3,6,0,3
+2,2023-11,13,Odoo - Inventario,2,6,0,4
+2,2023-11,14,Odoo - Contabilidad,0,6,0,4
+2,2023-11,15,Odoo - Fabricación,3,6,0,3
+2,2023-11,16,BI - Power BI,1,6,0,4
+2,2023-11,17,Reportes - Crystal Reports,3,6,0,2
+2,2023-11,18,Localización - Facturación electrónica,5,6,0,5
+2,2023-11,19,Integraciones - API y servicios,2,6,0,4
+3,2023-12,1,SAP B1 - Finanzas,2,6,0,5
+3,2023-12,2,SAP B1 - Compras,3,6,0,4
+3,2023-12,3,SAP B1 - Ventas,0,6,0,4
+3,2023-12,4,SAP B1 - Inventario y almacenes,0,6,0,5
+3,2023-12,5,SAP B1 - Producción,0,6,0,4
+3,2023-12,6,SAP B1 - Socios de negocio,0,6,0,3
+3,2023-12,7,SAP B1 - Bancos y conciliaciones,2,6,0,3
+3,2023-12,8,SAP B1 - Servicio y contratos,4,6,0,2
+3,2023-12,9,SAP HANA - Administración de BD,2,6,0,5
+3,2023-12,10,SAP HANA - Consultas y rendimiento,3,6,0,4
+3,2023-12,11,Odoo - Ventas,0,6,0,4
+3,2023-12,12,Odoo - Compras,3,6,0,3
+3,2023-12,13,Odoo - Inventario,1,6,0,4
+3,2023-12,14,Odoo - Contabilidad,2,6,0,4
+3,2023-12,15,Odoo - Fabricación,3,6,0,3
+3,2023-12,16,BI - Power BI,1,6,0,4
+3,2023-12,17,Reportes - Crystal Reports,2,6,0,2
+3,2023-12,18,Localización - Facturación electrónica,4,6,0,5
+3,2023-12,19,Integraciones - API y servicios,0,6,0,4
+4,2024-01,1,SAP B1 - Finanzas,0,8,1,5
+4,2024-01,2,SAP B1 - Compras,0,8,1,4
+4,2024-01,3,SAP B1 - Ventas,1,8,1,4
+4,2024-01,4,SAP B1 - Inventario y almacenes,0,8,1,5
+4,2024-01,5,SAP B1 - Producción,5,8,1,4
+4,2024-01,6,SAP B1 - Socios de negocio,3,8,1,3
+4,2024-01,7,SAP B1 - Bancos y conciliaciones,2,8,1,3
+4,2024-01,8,SAP B1 - Servicio y contratos,1,8,1,2
+4,2024-01,9,SAP HANA - Administración de BD,2,8,1,5
+4,2024-01,10,SAP HANA - Consultas y rendimiento,1,8,1,4
+4,2024-01,11,Odoo - Ventas,3,8,1,4
+4,2024-01,12,Odoo - Compras,1,8,1,3
+4,2024-01,13,Odoo - Inventario,2,8,1,4
+4,2024-01,14,Odoo - Contabilidad,3,8,1,4
+4,2024-01,15,Odoo - Fabricación,0,8,1,3
+4,2024-01,16,BI - Power BI,2,8,1,4
+4,2024-01,17,Reportes - Crystal Reports,0,8,1,2
+4,2024-01,18,Localización - Facturación electrónica,2,8,1,5
+4,2024-01,19,Integraciones - API y servicios,2,8,1,4
+5,2024-02,1,SAP B1 - Finanzas,1,8,0,5
+5,2024-02,2,SAP B1 - Compras,3,8,0,4
+5,2024-02,3,SAP B1 - Ventas,1,8,0,4
+5,2024-02,4,SAP B1 - Inventario y almacenes,4,8,0,5
+5,2024-02,5,SAP B1 - Producción,2,8,0,4
+5,2024-02,6,SAP B1 - Socios de negocio,3,8,0,3
+5,2024-02,7,SAP B1 - Bancos y conciliaciones,2,8,0,3
+5,2024-02,8,SAP B1 - Servicio y contratos,3,8,0,2
+5,2024-02,9,SAP HANA - Administración de BD,2,8,0,5
+5,2024-02,10,SAP HANA - Consultas y rendimiento,1,8,0,4
+5,2024-02,11,Odoo - Ventas,3,8,0,4
+5,2024-02,12,Odoo - Compras,1,8,0,3
+5,2024-02,13,Odoo - Inventario,3,8,0,4
+5,2024-02,14,Odoo - Contabilidad,6,8,0,4
+5,2024-02,15,Odoo - Fabricación,3,8,0,3
+5,2024-02,16,BI - Power BI,0,8,0,4
+5,2024-02,17,Reportes - Crystal Reports,4,8,0,2
+5,2024-02,18,Localización - Facturación electrónica,3,8,0,5
+5,2024-02,19,Integraciones - API y servicios,3,8,0,4
+6,2024-03,1,SAP B1 - Finanzas,5,10,1,5
+6,2024-03,2,SAP B1 - Compras,3,10,1,4
+6,2024-03,3,SAP B1 - Ventas,1,10,1,4
+6,2024-03,4,SAP B1 - Inventario y almacenes,6,10,1,5
+6,2024-03,5,SAP B1 - Producción,4,10,1,4
+6,2024-03,6,SAP B1 - Socios de negocio,5,10,1,3
+6,2024-03,7,SAP B1 - Bancos y conciliaciones,1,10,1,3
+6,2024-03,8,SAP B1 - Servicio y contratos,3,10,1,2
+6,2024-03,9,SAP HANA - Administración de BD,3,10,1,5
+6,2024-03,10,SAP HANA - Consultas y rendimiento,2,10,1,4
+6,2024-03,11,Odoo - Ventas,4,10,1,4
+6,2024-03,12,Odoo - Compras,2,10,1,3
+6,2024-03,13,Odoo - Inventario,0,10,1,4
+6,2024-03,14,Odoo - Contabilidad,4,10,1,4
+6,2024-03,15,Odoo - Fabricación,1,10,1,3
+6,2024-03,16,BI - Power BI,3,10,1,4
+6,2024-03,17,Reportes - Crystal Reports,2,10,1,2
+6,2024-03,18,Localización - Facturación electrónica,5,10,1,5
+6,2024-03,19,Integraciones - API y servicios,3,10,1,4
+7,2024-04,1,SAP B1 - Finanzas,1,10,2,5
+7,2024-04,2,SAP B1 - Compras,6,10,2,4
+7,2024-04,3,SAP B1 - Ventas,5,10,2,4
+7,2024-04,4,SAP B1 - Inventario y almacenes,3,10,2,5
+7,2024-04,5,SAP B1 - Producción,1,10,2,4
+7,2024-04,6,SAP B1 - Socios de negocio,6,10,2,3
+7,2024-04,7,SAP B1 - Bancos y conciliaciones,2,10,2,3
+7,2024-04,8,SAP B1 - Servicio y contratos,1,10,2,2
+7,2024-04,9,SAP HANA - Administración de BD,3,10,2,5
+7,2024-04,10,SAP HANA - Consultas y rendimiento,1,10,2,4
+7,2024-04,11,Odoo - Ventas,3,10,2,4
+7,2024-04,12,Odoo - Compras,1,10,2,3
+7,2024-04,13,Odoo - Inventario,0,10,2,4
+7,2024-04,14,Odoo - Contabilidad,1,10,2,4
+7,2024-04,15,Odoo - Fabricación,2,10,2,3
+7,2024-04,16,BI - Power BI,2,10,2,4
+7,2024-04,17,Reportes - Crystal Reports,2,10,2,2
+7,2024-04,18,Localización - Facturación electrónica,4,10,2,5
+7,2024-04,19,Integraciones - API y servicios,2,10,2,4
+8,2024-05,1,SAP B1 - Finanzas,7,10,2,5
+8,2024-05,2,SAP B1 - Compras,4,10,2,4
+8,2024-05,3,SAP B1 - Ventas,4,10,2,4
+8,2024-05,4,SAP B1 - Inventario y almacenes,1,10,2,5
+8,2024-05,5,SAP B1 - Producción,1,10,2,4
+8,2024-05,6,SAP B1 - Socios de negocio,2,10,2,3
+8,2024-05,7,SAP B1 - Bancos y conciliaciones,1,10,2,3
+8,2024-05,8,SAP B1 - Servicio y contratos,1,10,2,2
+8,2024-05,9,SAP HANA - Administración de BD,3,10,2,5
+8,2024-05,10,SAP HANA - Consultas y rendimiento,4,10,2,4
+8,2024-05,11,Odoo - Ventas,2,10,2,4
+8,2024-05,12,Odoo - Compras,3,10,2,3
+8,2024-05,13,Odoo - Inventario,4,10,2,4
+8,2024-05,14,Odoo - Contabilidad,2,10,2,4
+8,2024-05,15,Odoo - Fabricación,2,10,2,3
+8,2024-05,16,BI - Power BI,6,10,2,4
+8,2024-05,17,Reportes - Crystal Reports,3,10,2,2
+8,2024-05,18,Localización - Facturación electrónica,2,10,2,5
+8,2024-05,19,Integraciones - API y servicios,7,10,2,4
+9,2024-06,1,SAP B1 - Finanzas,4,10,1,5
+9,2024-06,2,SAP B1 - Compras,1,10,1,4
+9,2024-06,3,SAP B1 - Ventas,4,10,1,4
+9,2024-06,4,SAP B1 - Inventario y almacenes,0,10,1,5
+9,2024-06,5,SAP B1 - Producción,1,10,1,4
+9,2024-06,6,SAP B1 - Socios de negocio,7,10,1,3
+9,2024-06,7,SAP B1 - Bancos y conciliaciones,3,10,1,3
+9,2024-06,8,SAP B1 - Servicio y contratos,3,10,1,2
+9,2024-06,9,SAP HANA - Administración de BD,2,10,1,5
+9,2024-06,10,SAP HANA - Consultas y rendimiento,1,10,1,4
+9,2024-06,11,Odoo - Ventas,4,10,1,4
+9,2024-06,12,Odoo - Compras,4,10,1,3
+9,2024-06,13,Odoo - Inventario,0,10,1,4
+9,2024-06,14,Odoo - Contabilidad,2,10,1,4
+9,2024-06,15,Odoo - Fabricación,3,10,1,3
+9,2024-06,16,BI - Power BI,1,10,1,4
+9,2024-06,17,Reportes - Crystal Reports,3,10,1,2
+9,2024-06,18,Localización - Facturación electrónica,4,10,1,5
+9,2024-06,19,Integraciones - API y servicios,0,10,1,4
+10,2024-07,1,SAP B1 - Finanzas,2,10,1,5
+10,2024-07,2,SAP B1 - Compras,1,10,1,4
+10,2024-07,3,SAP B1 - Ventas,2,10,1,4
+10,2024-07,4,SAP B1 - Inventario y almacenes,0,10,1,5
+10,2024-07,5,SAP B1 - Producción,1,10,1,4
+10,2024-07,6,SAP B1 - Socios de negocio,2,10,1,3
+10,2024-07,7,SAP B1 - Bancos y conciliaciones,2,10,1,3
+10,2024-07,8,SAP B1 - Servicio y contratos,1,10,1,2
+10,2024-07,9,SAP HANA - Administración de BD,2,10,1,5
+10,2024-07,10,SAP HANA - Consultas y rendimiento,5,10,1,4
+10,2024-07,11,Odoo - Ventas,1,10,1,4
+10,2024-07,12,Odoo - Compras,3,10,1,3
+10,2024-07,13,Odoo - Inventario,6,10,1,4
+10,2024-07,14,Odoo - Contabilidad,4,10,1,4
+10,2024-07,15,Odoo - Fabricación,3,10,1,3
+10,2024-07,16,BI - Power BI,3,10,1,4
+10,2024-07,17,Reportes - Crystal Reports,1,10,1,2
+10,2024-07,18,Localización - Facturación electrónica,1,10,1,5
+10,2024-07,19,Integraciones - API y servicios,2,10,1,4
+11,2024-08,1,SAP B1 - Finanzas,4,10,0,5
+11,2024-08,2,SAP B1 - Compras,4,10,0,4
+11,2024-08,3,SAP B1 - Ventas,6,10,0,4
+11,2024-08,4,SAP B1 - Inventario y almacenes,1,10,0,5
+11,2024-08,5,SAP B1 - Producción,4,10,0,4
+11,2024-08,6,SAP B1 - Socios de negocio,0,10,0,3
+11,2024-08,7,SAP B1 - Bancos y conciliaciones,1,10,0,3
+11,2024-08,8,SAP B1 - Servicio y contratos,2,10,0,2
+11,2024-08,9,SAP HANA - Administración de BD,5,10,0,5
+11,2024-08,10,SAP HANA - Consultas y rendimiento,1,10,0,4
+11,2024-08,11,Odoo - Ventas,4,10,0,4
+11,2024-08,12,Odoo - Compras,0,10,0,3
+11,2024-08,13,Odoo - Inventario,4,10,0,4
+11,2024-08,14,Odoo - Contabilidad,5,10,0,4
+11,2024-08,15,Odoo - Fabricación,4,10,0,3
+11,2024-08,16,BI - Power BI,4,10,0,4
+11,2024-08,17,Reportes - Crystal Reports,1,10,0,2
+11,2024-08,18,Localización - Facturación electrónica,1,10,0,5
+11,2024-08,19,Integraciones - API y servicios,1,10,0,4
+12,2024-09,1,SAP B1 - Finanzas,2,10,0,5
+12,2024-09,2,SAP B1 - Compras,3,10,0,4
+12,2024-09,3,SAP B1 - Ventas,7,10,0,4
+12,2024-09,4,SAP B1 - Inventario y almacenes,2,10,0,5
+12,2024-09,5,SAP B1 - Producción,4,10,0,4
+12,2024-09,6,SAP B1 - Socios de negocio,2,10,0,3
+12,2024-09,7,SAP B1 - Bancos y conciliaciones,4,10,0,3
+12,2024-09,8,SAP B1 - Servicio y contratos,1,10,0,2
+12,2024-09,9,SAP HANA - Administración de BD,4,10,0,5
+12,2024-09,10,SAP HANA - Consultas y rendimiento,2,10,0,4
+12,2024-09,11,Odoo - Ventas,0,10,0,4
+12,2024-09,12,Odoo - Compras,1,10,0,3
+12,2024-09,13,Odoo - Inventario,4,10,0,4
+12,2024-09,14,Odoo - Contabilidad,6,10,0,4
+12,2024-09,15,Odoo - Fabricación,3,10,0,3
+12,2024-09,16,BI - Power BI,3,10,0,4
+12,2024-09,17,Reportes - Crystal Reports,3,10,0,2
+12,2024-09,18,Localización - Facturación electrónica,4,10,0,5
+12,2024-09,19,Integraciones - API y servicios,1,10,0,4
+13,2024-10,1,SAP B1 - Finanzas,6,12,1,5
+13,2024-10,2,SAP B1 - Compras,4,12,1,4
+13,2024-10,3,SAP B1 - Ventas,4,12,1,4
+13,2024-10,4,SAP B1 - Inventario y almacenes,7,12,1,5
+13,2024-10,5,SAP B1 - Producción,4,12,1,4
+13,2024-10,6,SAP B1 - Socios de negocio,6,12,1,3
+13,2024-10,7,SAP B1 - Bancos y conciliaciones,7,12,1,3
+13,2024-10,8,SAP B1 - Servicio y contratos,6,12,1,2
+13,2024-10,9,SAP HANA - Administración de BD,7,12,1,5
+13,2024-10,10,SAP HANA - Consultas y rendimiento,8,12,1,4
+13,2024-10,11,Odoo - Ventas,9,12,1,4
+13,2024-10,12,Odoo - Compras,2,12,1,3
+13,2024-10,13,Odoo - Inventario,6,12,1,4
+13,2024-10,14,Odoo - Contabilidad,9,12,1,4
+13,2024-10,15,Odoo - Fabricación,8,12,1,3
+13,2024-10,16,BI - Power BI,4,12,1,4
+13,2024-10,17,Reportes - Crystal Reports,3,12,1,2
+13,2024-10,18,Localización - Facturación electrónica,6,12,1,5
+13,2024-10,19,Integraciones - API y servicios,9,12,1,4
+14,2024-11,1,SAP B1 - Finanzas,3,12,1,5
+14,2024-11,2,SAP B1 - Compras,5,12,1,4
+14,2024-11,3,SAP B1 - Ventas,7,12,1,4
+14,2024-11,4,SAP B1 - Inventario y almacenes,2,12,1,5
+14,2024-11,5,SAP B1 - Producción,9,12,1,4
+14,2024-11,6,SAP B1 - Socios de negocio,3,12,1,3
+14,2024-11,7,SAP B1 - Bancos y conciliaciones,4,12,1,3
+14,2024-11,8,SAP B1 - Servicio y contratos,4,12,1,2
+14,2024-11,9,SAP HANA - Administración de BD,3,12,1,5
+14,2024-11,10,SAP HANA - Consultas y rendimiento,2,12,1,4
+14,2024-11,11,Odoo - Ventas,5,12,1,4
+14,2024-11,12,Odoo - Compras,9,12,1,3
+14,2024-11,13,Odoo - Inventario,3,12,1,4
+14,2024-11,14,Odoo - Contabilidad,6,12,1,4
+14,2024-11,15,Odoo - Fabricación,4,12,1,3
+14,2024-11,16,BI - Power BI,1,12,1,4
+14,2024-11,17,Reportes - Crystal Reports,4,12,1,2
+14,2024-11,18,Localización - Facturación electrónica,6,12,1,5
+14,2024-11,19,Integraciones - API y servicios,11,12,1,4
+15,2024-12,1,SAP B1 - Finanzas,6,13,0,5
+15,2024-12,2,SAP B1 - Compras,5,13,0,4
+15,2024-12,3,SAP B1 - Ventas,3,13,0,4
+15,2024-12,4,SAP B1 - Inventario y almacenes,4,13,0,5
+15,2024-12,5,SAP B1 - Producción,3,13,0,4
+15,2024-12,6,SAP B1 - Socios de negocio,5,13,0,3
+15,2024-12,7,SAP B1 - Bancos y conciliaciones,6,13,0,3
+15,2024-12,8,SAP B1 - Servicio y contratos,4,13,0,2
+15,2024-12,9,SAP HANA - Administración de BD,4,13,0,5
+15,2024-12,10,SAP HANA - Consultas y rendimiento,8,13,0,4
+15,2024-12,11,Odoo - Ventas,4,13,0,4
+15,2024-12,12,Odoo - Compras,5,13,0,3
+15,2024-12,13,Odoo - Inventario,8,13,0,4
+15,2024-12,14,Odoo - Contabilidad,8,13,0,4
+15,2024-12,15,Odoo - Fabricación,8,13,0,3
+15,2024-12,16,BI - Power BI,4,13,0,4
+15,2024-12,17,Reportes - Crystal Reports,6,13,0,2
+15,2024-12,18,Localización - Facturación electrónica,10,13,0,5
+15,2024-12,19,Integraciones - API y servicios,3,13,0,4
+16,2025-01,1,SAP B1 - Finanzas,5,12,0,5
+16,2025-01,2,SAP B1 - Compras,5,12,0,4
+16,2025-01,3,SAP B1 - Ventas,4,12,0,4
+16,2025-01,4,SAP B1 - Inventario y almacenes,2,12,0,5
+16,2025-01,5,SAP B1 - Producción,6,12,0,4
+16,2025-01,6,SAP B1 - Socios de negocio,3,12,0,3
+16,2025-01,7,SAP B1 - Bancos y conciliaciones,3,12,0,3
+16,2025-01,8,SAP B1 - Servicio y contratos,5,12,0,2
+16,2025-01,9,SAP HANA - Administración de BD,3,12,0,5
+16,2025-01,10,SAP HANA - Consultas y rendimiento,5,12,0,4
+16,2025-01,11,Odoo - Ventas,2,12,0,4
+16,2025-01,12,Odoo - Compras,0,12,0,3
+16,2025-01,13,Odoo - Inventario,3,12,0,4
+16,2025-01,14,Odoo - Contabilidad,1,12,0,4
+16,2025-01,15,Odoo - Fabricación,4,12,0,3
+16,2025-01,16,BI - Power BI,6,12,0,4
+16,2025-01,17,Reportes - Crystal Reports,4,12,0,2
+16,2025-01,18,Localización - Facturación electrónica,3,12,0,5
+16,2025-01,19,Integraciones - API y servicios,3,12,0,4
+17,2025-02,1,SAP B1 - Finanzas,5,13,0,5
+17,2025-02,2,SAP B1 - Compras,2,13,0,4
+17,2025-02,3,SAP B1 - Ventas,7,13,0,4
+17,2025-02,4,SAP B1 - Inventario y almacenes,4,13,0,5
+17,2025-02,5,SAP B1 - Producción,4,13,0,4
+17,2025-02,6,SAP B1 - Socios de negocio,3,13,0,3
+17,2025-02,7,SAP B1 - Bancos y conciliaciones,6,13,0,3
+17,2025-02,8,SAP B1 - Servicio y contratos,3,13,0,2
+17,2025-02,9,SAP HANA - Administración de BD,5,13,0,5
+17,2025-02,10,SAP HANA - Consultas y rendimiento,1,13,0,4
+17,2025-02,11,Odoo - Ventas,3,13,0,4
+17,2025-02,12,Odoo - Compras,3,13,0,3
+17,2025-02,13,Odoo - Inventario,5,13,0,4
+17,2025-02,14,Odoo - Contabilidad,4,13,0,4
+17,2025-02,15,Odoo - Fabricación,3,13,0,3
+17,2025-02,16,BI - Power BI,11,13,0,4
+17,2025-02,17,Reportes - Crystal Reports,3,13,0,2
+17,2025-02,18,Localización - Facturación electrónica,5,13,0,5
+17,2025-02,19,Integraciones - API y servicios,6,13,0,4
+18,2025-03,1,SAP B1 - Finanzas,3,13,0,5
+18,2025-03,2,SAP B1 - Compras,8,13,0,4
+18,2025-03,3,SAP B1 - Ventas,5,13,0,4
+18,2025-03,4,SAP B1 - Inventario y almacenes,7,13,0,5
+18,2025-03,5,SAP B1 - Producción,2,13,0,4
+18,2025-03,6,SAP B1 - Socios de negocio,5,13,0,3
+18,2025-03,7,SAP B1 - Bancos y conciliaciones,7,13,0,3
+18,2025-03,8,SAP B1 - Servicio y contratos,5,13,0,2
+18,2025-03,9,SAP HANA - Administración de BD,6,13,0,5
+18,2025-03,10,SAP HANA - Consultas y rendimiento,7,13,0,4
+18,2025-03,11,Odoo - Ventas,1,13,0,4
+18,2025-03,12,Odoo - Compras,5,13,0,3
+18,2025-03,13,Odoo - Inventario,7,13,0,4
+18,2025-03,14,Odoo - Contabilidad,4,13,0,4
+18,2025-03,15,Odoo - Fabricación,6,13,0,3
+18,2025-03,16,BI - Power BI,4,13,0,4
+18,2025-03,17,Reportes - Crystal Reports,7,13,0,2
+18,2025-03,18,Localización - Facturación electrónica,3,13,0,5
+18,2025-03,19,Integraciones - API y servicios,3,13,0,4
+19,2025-04,1,SAP B1 - Finanzas,4,13,0,5
+19,2025-04,2,SAP B1 - Compras,3,13,0,4
+19,2025-04,3,SAP B1 - Ventas,4,13,0,4
+19,2025-04,4,SAP B1 - Inventario y almacenes,6,13,0,5
+19,2025-04,5,SAP B1 - Producción,3,13,0,4
+19,2025-04,6,SAP B1 - Socios de negocio,5,13,0,3
+19,2025-04,7,SAP B1 - Bancos y conciliaciones,3,13,0,3
+19,2025-04,8,SAP B1 - Servicio y contratos,7,13,0,2
+19,2025-04,9,SAP HANA - Administración de BD,4,13,0,5
+19,2025-04,10,SAP HANA - Consultas y rendimiento,13,13,0,4
+19,2025-04,11,Odoo - Ventas,8,13,0,4
+19,2025-04,12,Odoo - Compras,5,13,0,3
+19,2025-04,13,Odoo - Inventario,3,13,0,4
+19,2025-04,14,Odoo - Contabilidad,7,13,0,4
+19,2025-04,15,Odoo - Fabricación,7,13,0,3
+19,2025-04,16,BI - Power BI,4,13,0,4
+19,2025-04,17,Reportes - Crystal Reports,4,13,0,2
+19,2025-04,18,Localización - Facturación electrónica,3,13,0,5
+19,2025-04,19,Integraciones - API y servicios,4,13,0,4
+20,2025-05,1,SAP B1 - Finanzas,6,13,0,5
+20,2025-05,2,SAP B1 - Compras,9,13,0,4
+20,2025-05,3,SAP B1 - Ventas,2,13,0,4
+20,2025-05,4,SAP B1 - Inventario y almacenes,6,13,0,5
+20,2025-05,5,SAP B1 - Producción,7,13,0,4
+20,2025-05,6,SAP B1 - Socios de negocio,7,13,0,3
+20,2025-05,7,SAP B1 - Bancos y conciliaciones,6,13,0,3
+20,2025-05,8,SAP B1 - Servicio y contratos,4,13,0,2
+20,2025-05,9,SAP HANA - Administración de BD,5,13,0,5
+20,2025-05,10,SAP HANA - Consultas y rendimiento,5,13,0,4
+20,2025-05,11,Odoo - Ventas,2,13,0,4
+20,2025-05,12,Odoo - Compras,4,13,0,3
+20,2025-05,13,Odoo - Inventario,5,13,0,4
+20,2025-05,14,Odoo - Contabilidad,8,13,0,4
+20,2025-05,15,Odoo - Fabricación,4,13,0,3
+20,2025-05,16,BI - Power BI,6,13,0,4
+20,2025-05,17,Reportes - Crystal Reports,2,13,0,2
+20,2025-05,18,Localización - Facturación electrónica,7,13,0,5
+20,2025-05,19,Integraciones - API y servicios,3,13,0,4
+21,2025-06,1,SAP B1 - Finanzas,4,12,0,5
+21,2025-06,2,SAP B1 - Compras,1,12,0,4
+21,2025-06,3,SAP B1 - Ventas,6,12,0,4
+21,2025-06,4,SAP B1 - Inventario y almacenes,3,12,0,5
+21,2025-06,5,SAP B1 - Producción,4,12,0,4
+21,2025-06,6,SAP B1 - Socios de negocio,4,12,0,3
+21,2025-06,7,SAP B1 - Bancos y conciliaciones,2,12,0,3
+21,2025-06,8,SAP B1 - Servicio y contratos,6,12,0,2
+21,2025-06,9,SAP HANA - Administración de BD,4,12,0,5
+21,2025-06,10,SAP HANA - Consultas y rendimiento,8,12,0,4
+21,2025-06,11,Odoo - Ventas,4,12,0,4
+21,2025-06,12,Odoo - Compras,6,12,0,3
+21,2025-06,13,Odoo - Inventario,4,12,0,4
+21,2025-06,14,Odoo - Contabilidad,3,12,0,4
+21,2025-06,15,Odoo - Fabricación,2,12,0,3
+21,2025-06,16,BI - Power BI,3,12,0,4
+21,2025-06,17,Reportes - Crystal Reports,4,12,0,2
+21,2025-06,18,Localización - Facturación electrónica,4,12,0,5
+21,2025-06,19,Integraciones - API y servicios,1,12,0,4
+22,2025-07,1,SAP B1 - Finanzas,6,15,0,5
+22,2025-07,2,SAP B1 - Compras,5,15,0,4
+22,2025-07,3,SAP B1 - Ventas,5,15,0,4
+22,2025-07,4,SAP B1 - Inventario y almacenes,4,15,0,5
+22,2025-07,5,SAP B1 - Producción,6,15,0,4
+22,2025-07,6,SAP B1 - Socios de negocio,3,15,0,3
+22,2025-07,7,SAP B1 - Bancos y conciliaciones,11,15,0,3
+22,2025-07,8,SAP B1 - Servicio y contratos,13,15,0,2
+22,2025-07,9,SAP HANA - Administración de BD,6,15,0,5
+22,2025-07,10,SAP HANA - Consultas y rendimiento,11,15,0,4
+22,2025-07,11,Odoo - Ventas,5,15,0,4
+22,2025-07,12,Odoo - Compras,8,15,0,3
+22,2025-07,13,Odoo - Inventario,5,15,0,4
+22,2025-07,14,Odoo - Contabilidad,7,15,0,4
+22,2025-07,15,Odoo - Fabricación,4,15,0,3
+22,2025-07,16,BI - Power BI,7,15,0,4
+22,2025-07,17,Reportes - Crystal Reports,5,15,0,2
+22,2025-07,18,Localización - Facturación electrónica,10,15,0,5
+22,2025-07,19,Integraciones - API y servicios,7,15,0,4
+23,2025-08,1,SAP B1 - Finanzas,8,16,0,5
+23,2025-08,2,SAP B1 - Compras,9,16,0,4
+23,2025-08,3,SAP B1 - Ventas,10,16,0,4
+23,2025-08,4,SAP B1 - Inventario y almacenes,8,16,0,5
+23,2025-08,5,SAP B1 - Producción,9,16,0,4
+23,2025-08,6,SAP B1 - Socios de negocio,9,16,0,3
+23,2025-08,7,SAP B1 - Bancos y conciliaciones,4,16,0,3
+23,2025-08,8,SAP B1 - Servicio y contratos,4,16,0,2
+23,2025-08,9,SAP HANA - Administración de BD,9,16,0,5
+23,2025-08,10,SAP HANA - Consultas y rendimiento,8,16,0,4
+23,2025-08,11,Odoo - Ventas,7,16,0,4
+23,2025-08,12,Odoo - Compras,6,16,0,3
+23,2025-08,13,Odoo - Inventario,8,16,0,4
+23,2025-08,14,Odoo - Contabilidad,6,16,0,4
+23,2025-08,15,Odoo - Fabricación,6,16,0,3
+23,2025-08,16,BI - Power BI,5,16,0,4
+23,2025-08,17,Reportes - Crystal Reports,3,16,0,2
+23,2025-08,18,Localización - Facturación electrónica,2,16,0,5
+23,2025-08,19,Integraciones - API y servicios,3,16,0,4
+24,2025-09,1,SAP B1 - Finanzas,9,17,0,5
+24,2025-09,2,SAP B1 - Compras,5,17,0,4
+24,2025-09,3,SAP B1 - Ventas,10,17,0,4
+24,2025-09,4,SAP B1 - Inventario y almacenes,10,17,0,5
+24,2025-09,5,SAP B1 - Producción,14,17,0,4
+24,2025-09,6,SAP B1 - Socios de negocio,9,17,0,3
+24,2025-09,7,SAP B1 - Bancos y conciliaciones,6,17,0,3
+24,2025-09,8,SAP B1 - Servicio y contratos,9,17,0,2
+24,2025-09,9,SAP HANA - Administración de BD,3,17,0,5
+24,2025-09,10,SAP HANA - Consultas y rendimiento,6,17,0,4
+24,2025-09,11,Odoo - Ventas,10,17,0,4
+24,2025-09,12,Odoo - Compras,5,17,0,3
+24,2025-09,13,Odoo - Inventario,9,17,0,4
+24,2025-09,14,Odoo - Contabilidad,11,17,0,4
+24,2025-09,15,Odoo - Fabricación,8,17,0,3
+24,2025-09,16,BI - Power BI,4,17,0,4
+24,2025-09,17,Reportes - Crystal Reports,5,17,0,2
+24,2025-09,18,Localización - Facturación electrónica,7,17,0,5
+24,2025-09,19,Integraciones - API y servicios,9,17,0,4
+25,2025-10,1,SAP B1 - Finanzas,14,17,0,5
+25,2025-10,2,SAP B1 - Compras,6,17,0,4
+25,2025-10,3,SAP B1 - Ventas,6,17,0,4
+25,2025-10,4,SAP B1 - Inventario y almacenes,10,17,0,5
+25,2025-10,5,SAP B1 - Producción,6,17,0,4
+25,2025-10,6,SAP B1 - Socios de negocio,14,17,0,3
+25,2025-10,7,SAP B1 - Bancos y conciliaciones,5,17,0,3
+25,2025-10,8,SAP B1 - Servicio y contratos,6,17,0,2
+25,2025-10,9,SAP HANA - Administración de BD,9,17,0,5
+25,2025-10,10,SAP HANA - Consultas y rendimiento,9,17,0,4
+25,2025-10,11,Odoo - Ventas,7,17,0,4
+25,2025-10,12,Odoo - Compras,12,17,0,3
+25,2025-10,13,Odoo - Inventario,13,17,0,4
+25,2025-10,14,Odoo - Contabilidad,7,17,0,4
+25,2025-10,15,Odoo - Fabricación,9,17,0,3
+25,2025-10,16,BI - Power BI,9,17,0,4
+25,2025-10,17,Reportes - Crystal Reports,4,17,0,2
+25,2025-10,18,Localización - Facturación electrónica,4,17,0,5
+25,2025-10,19,Integraciones - API y servicios,11,17,0,4
+26,2025-11,1,SAP B1 - Finanzas,13,17,0,5
+26,2025-11,2,SAP B1 - Compras,12,17,0,4
+26,2025-11,3,SAP B1 - Ventas,4,17,0,4
+26,2025-11,4,SAP B1 - Inventario y almacenes,1,17,0,5
+26,2025-11,5,SAP B1 - Producción,8,17,0,4
+26,2025-11,6,SAP B1 - Socios de negocio,7,17,0,3
+26,2025-11,7,SAP B1 - Bancos y conciliaciones,9,17,0,3
+26,2025-11,8,SAP B1 - Servicio y contratos,4,17,0,2
+26,2025-11,9,SAP HANA - Administración de BD,0,17,0,5
+26,2025-11,10,SAP HANA - Consultas y rendimiento,7,17,0,4
+26,2025-11,11,Odoo - Ventas,13,17,0,4
+26,2025-11,12,Odoo - Compras,4,17,0,3
+26,2025-11,13,Odoo - Inventario,15,17,0,4
+26,2025-11,14,Odoo - Contabilidad,5,17,0,4
+26,2025-11,15,Odoo - Fabricación,11,17,0,3
+26,2025-11,16,BI - Power BI,5,17,0,4
+26,2025-11,17,Reportes - Crystal Reports,4,17,0,2
+26,2025-11,18,Localización - Facturación electrónica,8,17,0,5
+26,2025-11,19,Integraciones - API y servicios,8,17,0,4
+27,2025-12,1,SAP B1 - Finanzas,10,17,2,5
+27,2025-12,2,SAP B1 - Compras,7,17,2,4
+27,2025-12,3,SAP B1 - Ventas,6,17,2,4
+27,2025-12,4,SAP B1 - Inventario y almacenes,9,17,2,5
+27,2025-12,5,SAP B1 - Producción,4,17,2,4
+27,2025-12,6,SAP B1 - Socios de negocio,8,17,2,3
+27,2025-12,7,SAP B1 - Bancos y conciliaciones,12,17,2,3
+27,2025-12,8,SAP B1 - Servicio y contratos,6,17,2,2
+27,2025-12,9,SAP HANA - Administración de BD,8,17,2,5
+27,2025-12,10,SAP HANA - Consultas y rendimiento,9,17,2,4
+27,2025-12,11,Odoo - Ventas,8,17,2,4
+27,2025-12,12,Odoo - Compras,4,17,2,3
+27,2025-12,13,Odoo - Inventario,7,17,2,4
+27,2025-12,14,Odoo - Contabilidad,7,17,2,4
+27,2025-12,15,Odoo - Fabricación,14,17,2,3
+27,2025-12,16,BI - Power BI,9,17,2,4
+27,2025-12,17,Reportes - Crystal Reports,7,17,2,2
+27,2025-12,18,Localización - Facturación electrónica,10,17,2,5
+27,2025-12,19,Integraciones - API y servicios,10,17,2,4
+28,2026-01,1,SAP B1 - Finanzas,6,17,0,5
+28,2026-01,2,SAP B1 - Compras,10,17,0,4
+28,2026-01,3,SAP B1 - Ventas,10,17,0,4
+28,2026-01,4,SAP B1 - Inventario y almacenes,6,17,0,5
+28,2026-01,5,SAP B1 - Producción,12,17,0,4
+28,2026-01,6,SAP B1 - Socios de negocio,6,17,0,3
+28,2026-01,7,SAP B1 - Bancos y conciliaciones,2,17,0,3
+28,2026-01,8,SAP B1 - Servicio y contratos,7,17,0,2
+28,2026-01,9,SAP HANA - Administración de BD,8,17,0,5
+28,2026-01,10,SAP HANA - Consultas y rendimiento,6,17,0,4
+28,2026-01,11,Odoo - Ventas,10,17,0,4
+28,2026-01,12,Odoo - Compras,7,17,0,3
+28,2026-01,13,Odoo - Inventario,5,17,0,4
+28,2026-01,14,Odoo - Contabilidad,6,17,0,4
+28,2026-01,15,Odoo - Fabricación,4,17,0,3
+28,2026-01,16,BI - Power BI,9,17,0,4
+28,2026-01,17,Reportes - Crystal Reports,8,17,0,2
+28,2026-01,18,Localización - Facturación electrónica,9,17,0,5
+28,2026-01,19,Integraciones - API y servicios,12,17,0,4
+29,2026-02,1,SAP B1 - Finanzas,8,17,0,5
+29,2026-02,2,SAP B1 - Compras,7,17,0,4
+29,2026-02,3,SAP B1 - Ventas,6,17,0,4
+29,2026-02,4,SAP B1 - Inventario y almacenes,9,17,0,5
+29,2026-02,5,SAP B1 - Producción,9,17,0,4
+29,2026-02,6,SAP B1 - Socios de negocio,6,17,0,3
+29,2026-02,7,SAP B1 - Bancos y conciliaciones,9,17,0,3
+29,2026-02,8,SAP B1 - Servicio y contratos,5,17,0,2
+29,2026-02,9,SAP HANA - Administración de BD,5,17,0,5
+29,2026-02,10,SAP HANA - Consultas y rendimiento,4,17,0,4
+29,2026-02,11,Odoo - Ventas,8,17,0,4
+29,2026-02,12,Odoo - Compras,7,17,0,3
+29,2026-02,13,Odoo - Inventario,5,17,0,4
+29,2026-02,14,Odoo - Contabilidad,7,17,0,4
+29,2026-02,15,Odoo - Fabricación,10,17,0,3
+29,2026-02,16,BI - Power BI,6,17,0,4
+29,2026-02,17,Reportes - Crystal Reports,4,17,0,2
+29,2026-02,18,Localización - Facturación electrónica,4,17,0,5
+29,2026-02,19,Integraciones - API y servicios,0,17,0,4
+30,2026-03,1,SAP B1 - Finanzas,9,17,1,5
+30,2026-03,2,SAP B1 - Compras,10,17,1,4
+30,2026-03,3,SAP B1 - Ventas,8,17,1,4
+30,2026-03,4,SAP B1 - Inventario y almacenes,8,17,1,5
+30,2026-03,5,SAP B1 - Producción,3,17,1,4
+30,2026-03,6,SAP B1 - Socios de negocio,10,17,1,3
+30,2026-03,7,SAP B1 - Bancos y conciliaciones,5,17,1,3
+30,2026-03,8,SAP B1 - Servicio y contratos,6,17,1,2
+30,2026-03,9,SAP HANA - Administración de BD,13,17,1,5
+30,2026-03,10,SAP HANA - Consultas y rendimiento,5,17,1,4
+30,2026-03,11,Odoo - Ventas,7,17,1,4
+30,2026-03,12,Odoo - Compras,10,17,1,3
+30,2026-03,13,Odoo - Inventario,4,17,1,4
+30,2026-03,14,Odoo - Contabilidad,7,17,1,4
+30,2026-03,15,Odoo - Fabricación,7,17,1,3
+30,2026-03,16,BI - Power BI,10,17,1,4
+30,2026-03,17,Reportes - Crystal Reports,9,17,1,2
+30,2026-03,18,Localización - Facturación electrónica,8,17,1,5
+30,2026-03,19,Integraciones - API y servicios,10,17,1,4
+31,2026-04,1,SAP B1 - Finanzas,12,16,0,5
+31,2026-04,2,SAP B1 - Compras,9,16,0,4
+31,2026-04,3,SAP B1 - Ventas,12,16,0,4
+31,2026-04,4,SAP B1 - Inventario y almacenes,10,16,0,5
+31,2026-04,5,SAP B1 - Producción,8,16,0,4
+31,2026-04,6,SAP B1 - Socios de negocio,7,16,0,3
+31,2026-04,7,SAP B1 - Bancos y conciliaciones,4,16,0,3
+31,2026-04,8,SAP B1 - Servicio y contratos,4,16,0,2
+31,2026-04,9,SAP HANA - Administración de BD,4,16,0,5
+31,2026-04,10,SAP HANA - Consultas y rendimiento,6,16,0,4
+31,2026-04,11,Odoo - Ventas,5,16,0,4
+31,2026-04,12,Odoo - Compras,5,16,0,3
+31,2026-04,13,Odoo - Inventario,9,16,0,4
+31,2026-04,14,Odoo - Contabilidad,10,16,0,4
+31,2026-04,15,Odoo - Fabricación,10,16,0,3
+31,2026-04,16,BI - Power BI,5,16,0,4
+31,2026-04,17,Reportes - Crystal Reports,5,16,0,2
+31,2026-04,18,Localización - Facturación electrónica,11,16,0,5
+31,2026-04,19,Integraciones - API y servicios,14,16,0,4
+32,2026-05,1,SAP B1 - Finanzas,9,16,0,5
+32,2026-05,2,SAP B1 - Compras,4,16,0,4
+32,2026-05,3,SAP B1 - Ventas,4,16,0,4
+32,2026-05,4,SAP B1 - Inventario y almacenes,9,16,0,5
+32,2026-05,5,SAP B1 - Producción,11,16,0,4
+32,2026-05,6,SAP B1 - Socios de negocio,10,16,0,3
+32,2026-05,7,SAP B1 - Bancos y conciliaciones,6,16,0,3
+32,2026-05,8,SAP B1 - Servicio y contratos,8,16,0,2
+32,2026-05,9,SAP HANA - Administración de BD,6,16,0,5
+32,2026-05,10,SAP HANA - Consultas y rendimiento,6,16,0,4
+32,2026-05,11,Odoo - Ventas,6,16,0,4
+32,2026-05,12,Odoo - Compras,9,16,0,3
+32,2026-05,13,Odoo - Inventario,6,16,0,4
+32,2026-05,14,Odoo - Contabilidad,8,16,0,4
+32,2026-05,15,Odoo - Fabricación,5,16,0,3
+32,2026-05,16,BI - Power BI,5,16,0,4
+32,2026-05,17,Reportes - Crystal Reports,5,16,0,2
+32,2026-05,18,Localización - Facturación electrónica,9,16,0,5
+32,2026-05,19,Integraciones - API y servicios,6,16,0,4
+33,2026-06,1,SAP B1 - Finanzas,4,16,0,5
+33,2026-06,2,SAP B1 - Compras,5,16,0,4
+33,2026-06,3,SAP B1 - Ventas,9,16,0,4
+33,2026-06,4,SAP B1 - Inventario y almacenes,8,16,0,5
+33,2026-06,5,SAP B1 - Producción,3,16,0,4
+33,2026-06,6,SAP B1 - Socios de negocio,12,16,0,3
+33,2026-06,7,SAP B1 - Bancos y conciliaciones,7,16,0,3
+33,2026-06,8,SAP B1 - Servicio y contratos,6,16,0,2
+33,2026-06,9,SAP HANA - Administración de BD,13,16,0,5
+33,2026-06,10,SAP HANA - Consultas y rendimiento,6,16,0,4
+33,2026-06,11,Odoo - Ventas,9,16,0,4
+33,2026-06,12,Odoo - Compras,5,16,0,3
+33,2026-06,13,Odoo - Inventario,7,16,0,4
+33,2026-06,14,Odoo - Contabilidad,8,16,0,4
+33,2026-06,15,Odoo - Fabricación,6,16,0,3
+33,2026-06,16,BI - Power BI,7,16,0,4
+33,2026-06,17,Reportes - Crystal Reports,3,16,0,2
+33,2026-06,18,Localización - Facturación electrónica,6,16,0,5
+33,2026-06,19,Integraciones - API y servicios,4,16,0,4
+34,2026-07,1,SAP B1 - Finanzas,5,16,0,5
+34,2026-07,2,SAP B1 - Compras,1,16,0,4
+34,2026-07,3,SAP B1 - Ventas,1,16,0,4
+34,2026-07,4,SAP B1 - Inventario y almacenes,14,16,0,5
+34,2026-07,5,SAP B1 - Producción,5,16,0,4
+34,2026-07,6,SAP B1 - Socios de negocio,6,16,0,3
+34,2026-07,7,SAP B1 - Bancos y conciliaciones,7,16,0,3
+34,2026-07,8,SAP B1 - Servicio y contratos,11,16,0,2
+34,2026-07,9,SAP HANA - Administración de BD,8,16,0,5
+34,2026-07,10,SAP HANA - Consultas y rendimiento,6,16,0,4
+34,2026-07,11,Odoo - Ventas,10,16,0,4
+34,2026-07,12,Odoo - Compras,7,16,0,3
+34,2026-07,13,Odoo - Inventario,8,16,0,4
+34,2026-07,14,Odoo - Contabilidad,7,16,0,4
+34,2026-07,15,Odoo - Fabricación,7,16,0,3
+34,2026-07,16,BI - Power BI,3,16,0,4
+34,2026-07,17,Reportes - Crystal Reports,2,16,0,2
+34,2026-07,18,Localización - Facturación electrónica,6,16,0,5
+34,2026-07,19,Integraciones - API y servicios,11,16,0,4
+35,2026-08,1,SAP B1 - Finanzas,4,16,0,5
+35,2026-08,2,SAP B1 - Compras,8,16,0,4
+35,2026-08,3,SAP B1 - Ventas,10,16,0,4
+35,2026-08,4,SAP B1 - Inventario y almacenes,8,16,0,5
+35,2026-08,5,SAP B1 - Producción,9,16,0,4
+35,2026-08,6,SAP B1 - Socios de negocio,4,16,0,3
+35,2026-08,7,SAP B1 - Bancos y conciliaciones,6,16,0,3
+35,2026-08,8,SAP B1 - Servicio y contratos,6,16,0,2
+35,2026-08,9,SAP HANA - Administración de BD,5,16,0,5
+35,2026-08,10,SAP HANA - Consultas y rendimiento,12,16,0,4
+35,2026-08,11,Odoo - Ventas,7,16,0,4
+35,2026-08,12,Odoo - Compras,12,16,0,3
+35,2026-08,13,Odoo - Inventario,6,16,0,4
+35,2026-08,14,Odoo - Contabilidad,4,16,0,4
+35,2026-08,15,Odoo - Fabricación,11,16,0,3
+35,2026-08,16,BI - Power BI,10,16,0,4
+35,2026-08,17,Reportes - Crystal Reports,6,16,0,2
+35,2026-08,18,Localización - Facturación electrónica,8,16,0,5
+35,2026-08,19,Integraciones - API y servicios,5,16,0,4
+36,2026-09,1,SAP B1 - Finanzas,6,16,1,5
+36,2026-09,2,SAP B1 - Compras,5,16,1,4
+36,2026-09,3,SAP B1 - Ventas,6,16,1,4
+36,2026-09,4,SAP B1 - Inventario y almacenes,4,16,1,5
+36,2026-09,5,SAP B1 - Producción,6,16,1,4
+36,2026-09,6,SAP B1 - Socios de negocio,7,16,1,3
+36,2026-09,7,SAP B1 - Bancos y conciliaciones,4,16,1,3
+36,2026-09,8,SAP B1 - Servicio y contratos,7,16,1,2
+36,2026-09,9,SAP HANA - Administración de BD,3,16,1,5
+36,2026-09,10,SAP HANA - Consultas y rendimiento,4,16,1,4
+36,2026-09,11,Odoo - Ventas,5,16,1,4
+36,2026-09,12,Odoo - Compras,4,16,1,3
+36,2026-09,13,Odoo - Inventario,7,16,1,4
+36,2026-09,14,Odoo - Contabilidad,2,16,1,4
+36,2026-09,15,Odoo - Fabricación,3,16,1,3
+36,2026-09,16,BI - Power BI,10,16,1,4
+36,2026-09,17,Reportes - Crystal Reports,4,16,1,2
+36,2026-09,18,Localización - Facturación electrónica,2,16,1,5
+36,2026-09,19,Integraciones - API y servicios,4,16,1,4

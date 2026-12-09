@@ -1,0 +1,20 @@
+ID_Modulo,Modulo,Peso_Productividad
+1,SAP B1 - Finanzas,5
+2,SAP B1 - Compras,4
+3,SAP B1 - Ventas,4
+4,SAP B1 - Inventario y almacenes,5
+5,SAP B1 - Producción,4
+6,SAP B1 - Socios de negocio,3
+7,SAP B1 - Bancos y conciliaciones,3
+8,SAP B1 - Servicio y contratos,2
+9,SAP HANA - Administración de BD,5
+10,SAP HANA - Consultas y rendimiento,4
+11,Odoo - Ventas,4
+12,Odoo - Compras,3
+13,Odoo - Inventario,4
+14,Odoo - Contabilidad,4
+15,Odoo - Fabricación,3
+16,BI - Power BI,4
+17,Reportes - Crystal Reports,2
+18,Localización - Facturación electrónica,5
+19,Integraciones - API y servicios,4

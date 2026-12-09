@@ -1,197 +1,96 @@
-<!doctype html>
-<html lang="es">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CFR BI · Prototipo de verificación</title>
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>CFR · Inteligencia de negocios</title>
 <style>
-  :root { --tinta:#1f2a37; --suave:#5b6675; --linea:#d5dbe3; --fondo:#f4f6f9; --panel:#ffffff;
-          --acento:#1f4e79; --real:#1f4e79; --est:#c55a11; --verde:#2e7d32; --ambar:#b7791f; --rojo:#c62828; }
-  * { box-sizing:border-box; }
-  body { margin:0; font:14px/1.45 "Segoe UI", Arial, sans-serif; color:var(--tinta); background:var(--fondo); }
-  header { background:var(--acento); color:#fff; padding:12px 20px; display:flex; align-items:baseline; gap:16px; flex-wrap:wrap; }
-  header h1 { font-size:17px; margin:0; font-weight:600; }
-  header span { font-size:12px; opacity:.85; }
-  nav { display:flex; gap:2px; padding:0 20px; background:#e3e8ef; border-bottom:1px solid var(--linea); }
-  nav button { border:0; background:none; padding:10px 14px; font:inherit; color:var(--suave); cursor:pointer; border-bottom:3px solid transparent; }
-  nav button[aria-selected="true"] { color:var(--acento); border-bottom-color:var(--acento); font-weight:600; }
-  main { padding:18px 20px; max-width:1100px; }
-  section[hidden] { display:none; }
-  .filtros { display:flex; gap:12px; align-items:end; flex-wrap:wrap; background:var(--panel); border:1px solid var(--linea); padding:12px; }
-  label { display:flex; flex-direction:column; font-size:12px; color:var(--suave); gap:3px; }
-  select { font:inherit; padding:5px 6px; border:1px solid #b9c2cd; background:#fff; min-width:120px; }
-  .btn { font:inherit; padding:7px 16px; background:var(--acento); color:#fff; border:0; cursor:pointer; }
-  .btn:disabled { background:#8a9bb0; cursor:wait; }
-  .msg { margin:12px 0 0; padding:8px 10px; border-left:4px solid var(--rojo); background:#fdecea; color:#8e1b1b; }
-  .msg[hidden] { display:none; }
-  .kpis { display:grid; grid-template-columns:repeat(auto-fit, minmax(150px, 1fr)); gap:10px; margin:14px 0; }
-  .kpi { background:var(--panel); border:1px solid var(--linea); padding:10px 12px; }
-  .kpi b { display:block; font-size:22px; font-variant-numeric:tabular-nums; }
-  .kpi small { color:var(--suave); }
-  .panel { background:var(--panel); border:1px solid var(--linea); padding:12px; margin-top:12px; overflow-x:auto; }
-  .panel h2 { font-size:14px; margin:0 0 8px; }
-  table { border-collapse:collapse; width:100%; font-variant-numeric:tabular-nums; }
-  th, td { text-align:left; padding:5px 8px; border-bottom:1px solid var(--linea); white-space:nowrap; }
-  th { font-weight:600; color:var(--suave); font-size:12px; }
-  .ley { display:flex; gap:14px; font-size:12px; color:var(--suave); }
-  .ley i { display:inline-block; width:14px; height:3px; vertical-align:middle; margin-right:4px; }
-  .sem { display:inline-block; width:10px; height:10px; border-radius:50%; margin-right:6px; vertical-align:-1px; }
-  .Verde { background:var(--verde); } .Ámbar { background:var(--ambar); } .Rojo { background:var(--rojo); }
-  .vacio { color:var(--suave); padding:20px 0; }
-  #t-ejec td { white-space:normal; }
-  svg text { font:11px "Segoe UI", Arial, sans-serif; fill:var(--suave); }
-</style>
-</head>
-<body>
-<header><h1>CFR Business &amp; Solutions · Inteligencia de negocios</h1><span>Prototipo de verificación v1.0.0 · datos del experimento v2.1 (semilla 2026)</span></header>
-<nav role="tablist">
-  <button role="tab" id="tab-p01" aria-selected="true" data-p="p01">P-01 Proyección de demanda</button>
-  <button role="tab" id="tab-p02" aria-selected="false" data-p="p02">P-02 Cumplimiento del SLA</button>
-  <button role="tab" id="tab-p03" aria-selected="false" data-p="p03">P-03 Ejecuciones y cargas</button>
-</nav>
-<main>
-  <!-- P-01 -->
-  <section id="p01">
-    <div class="filtros">
-      <label>Módulo<select id="f-modulo"></select></label>
-      <label>Desde<select id="f-desde"></select></label>
-      <label>Hasta<select id="f-hasta"></select></label>
-      <button class="btn" id="btn-proyeccion">Consultar</button>
-    </div>
-    <p class="msg" id="msg-p01" role="alert" hidden></p>
-    <div id="vista-p01"><p class="vacio">Seleccione un módulo y un periodo, luego pulse Consultar.</p></div>
-  </section>
-  <!-- P-02 -->
-  <section id="p02" hidden>
-    <div class="filtros">
-      <label>Tipo de contrato<select id="f-tipo"><option>Contrato</option><option>Bolsa de horas</option></select></label>
-      <label>Prioridad<select id="f-prio"><option>Todas</option><option>Alta</option><option>Media</option><option>Baja</option></select></label>
-      <button class="btn" id="btn-sla">Consultar</button>
-    </div>
-    <p class="msg" id="msg-p02" role="alert" hidden></p>
-    <div id="vista-p02"><p class="vacio">Elija el tipo de contrato y la prioridad, luego pulse Consultar.</p></div>
-  </section>
-  <!-- P-03 -->
-  <section id="p03" hidden>
-    <div class="filtros"><button class="btn" id="btn-ejec">Actualizar</button></div>
-    <p class="msg" id="msg-p03" role="alert" hidden></p>
-    <div id="vista-p03"><p class="vacio">Pulse Actualizar para ver el registro de ejecuciones.</p></div>
-  </section>
-</main>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,Arial,sans-serif;background:#f3f5f9;color:#1d2433}
+.top{background:#1f4e79;color:#fff;padding:14px 22px;font-size:17px;font-weight:700}.top small{font-weight:400;font-size:11px;margin-left:12px;opacity:.85}
+.tabs{background:#e3e8f1;display:flex;padding:0 14px}.tab{padding:10px 16px;font-size:13px;color:#4a5670;border:0;background:none;cursor:pointer}.tab.on{background:#f3f5f9;color:#1f4e79;font-weight:600;border-bottom:2px solid #1f4e79}
+.wrap{padding:16px 22px;max-width:1100px}.panel{background:#fff;border:1px solid #dbe1ec;border-radius:6px;padding:14px;margin-bottom:14px}
+.ctl{display:flex;gap:18px;align-items:flex-end}label{font-size:11px;color:#5b6783;display:block;margin-bottom:3px}
+select{border:1px solid #c4ccdb;border-radius:4px;padding:5px 8px;font-size:13px;background:#fff;min-width:110px}
+button.btn{background:#1f4e79;color:#fff;border:0;border-radius:4px;padding:7px 16px;font-size:13px;cursor:pointer}button.btn:disabled{opacity:.5;cursor:not-allowed}
+.kpis{display:flex;gap:14px;margin-bottom:14px}.kpi{flex:1;background:#fff;border:1px solid #dbe1ec;border-radius:6px;padding:10px 14px}
+.kpi .l{font-size:11px;color:#5b6783}.kpi .v{font-size:22px;font-weight:700;margin-top:3px}
+h3{margin:0 0 8px;font-size:13px}table{width:100%;border-collapse:collapse;font-size:12px}th{text-align:left;color:#5b6783;padding:6px 8px;border-bottom:1px solid #dbe1ec}td{padding:6px 8px;border-bottom:1px solid #eef1f6}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px}.err{background:#fdecea;color:#b71c1c;border:1px solid #f5c2c0;border-radius:4px;padding:8px 12px;margin-bottom:12px;font-size:13px}
+.oculto{display:none}.eq{font-size:11px;color:#5b6783;margin-top:6px}
+</style></head><body>
+<div class="top">CFR Business &amp; Solutions · Inteligencia de negocios<small id="version">Prototipo de verificación</small></div>
+<div class="tabs"><button class="tab on" data-tab="p1" id="tab-p1">P-01 Proyección de demanda</button><button class="tab" data-tab="p2" id="tab-p2">P-02 Cumplimiento del SLA</button><button class="tab" data-tab="p3" id="tab-p3">P-03 Ejecuciones y cargas</button></div>
+<div class="wrap"><div id="mensaje-error" class="err oculto" role="alert"></div>
+<section id="p1"><div class="panel"><div class="ctl">
+<div><label for="p1-modulo">Módulo</label><select id="p1-modulo"></select></div>
+<div><label for="p1-desde">Desde</label><select id="p1-desde"></select></div>
+<div><label for="p1-hasta">Hasta</label><select id="p1-hasta"></select></div>
+<button class="btn" id="p1-consultar">Consultar</button></div></div>
+<div class="kpis"><div class="kpi"><div class="l">Tickets reales</div><div class="v" id="p1-real">–</div></div><div class="kpi"><div class="l">Tickets estimados (RLM)</div><div class="v" id="p1-est">–</div></div><div class="kpi"><div class="l">RMSE del periodo</div><div class="v" id="p1-rmse">–</div></div><div class="kpi"><div class="l">MAE del periodo</div><div class="v" id="p1-mae">–</div></div></div>
+<div class="panel"><h3 id="p1-titulo">Tickets reales y estimados</h3><div id="p1-grafico"></div>
+<table id="p1-tabla"><thead><tr><th>Periodo</th><th>Real</th><th>Estimado</th></tr></thead><tbody></tbody></table><div class="eq" id="p1-eq"></div></div></section>
+<section id="p2" class="oculto"><div class="panel"><div class="ctl">
+<div><label for="p2-tipo">Tipo de contrato</label><select id="p2-tipo"><option>Contrato</option><option>Bolsa de horas</option><option>Cotización</option></select></div>
+<div><label for="p2-prioridad">Prioridad</label><select id="p2-prioridad"><option>Todas</option><option>Alta</option><option>Media</option><option>Baja</option></select></div>
+<button class="btn" id="p2-consultar">Consultar</button></div></div>
+<div class="kpis"><div class="kpi"><div class="l" id="p2-l-total">Tickets clasificados</div><div class="v" id="p2-total">–</div></div><div class="kpi"><div class="l"><span class="dot" style="background:#2e7d32"></span>Verde (&lt; 70 % del plazo)</div><div class="v" id="p2-verde">–</div></div><div class="kpi"><div class="l"><span class="dot" style="background:#e08e0b"></span>Ámbar (70 % a 100 %)</div><div class="v" id="p2-ambar">–</div></div><div class="kpi"><div class="l"><span class="dot" style="background:#c62828"></span>Rojo (plazo vencido)</div><div class="v" id="p2-rojo">–</div></div><div class="kpi"><div class="l">Cumplimiento del SLA</div><div class="v" id="p2-cumpl">–</div></div></div>
+<div class="panel"><h3>Últimos 15 tickets</h3><table id="p2-tabla"><thead><tr><th>Ticket</th><th>Creación</th><th>Prioridad</th><th>Horas</th><th>Semáforo</th></tr></thead><tbody></tbody></table></div></section>
+<section id="p3" class="oculto"><div class="panel"><button class="btn" id="p3-actualizar">Actualizar</button></div>
+<div class="panel"><h3>Ejecuciones del modelo</h3><table id="p3-ejecuciones"><thead><tr><th>Id</th><th>Marca de tiempo</th><th>Algoritmo</th><th>Datos</th><th>Semilla</th><th>Partición</th><th>SHA-256 (12)</th></tr></thead><tbody></tbody></table><div class="eq" id="p3-coef"></div></div>
+<div class="panel"><h3>Última carga del ETL</h3><table id="p3-carga"><thead><tr><th>Regla</th><th style="text-align:right">Registros</th></tr></thead><tbody></tbody></table></div></section></div>
 <script>
-const $ = s => document.querySelector(s);
-const fmt = (n, d = 2) => Number(n).toLocaleString("es-PE", { minimumFractionDigits: d, maximumFractionDigits: d });
-const SIN_SERVIDOR = "Error: Servidor de datos no accesible";
-
-// Pestañas
-document.querySelectorAll("nav button").forEach(b => b.addEventListener("click", () => {
-  document.querySelectorAll("nav button").forEach(x => x.setAttribute("aria-selected", x === b));
-  document.querySelectorAll("main section").forEach(s => s.hidden = s.id !== b.dataset.p);
-}));
-
-// Consulta con bloqueo de interacciones duplicadas: el botón queda deshabilitado mientras la
-// solicitud está en curso; si falla, se muestra el mensaje y se conserva la última vista.
-async function consultar(boton, msg, url, pintar) {
-  if (boton.disabled) return;
-  boton.disabled = true;
-  msg.hidden = true;
-  try {
-    const r = await fetch(url);
-    let datos = null;
-    try { datos = await r.json(); } catch (_) { /* respuesta no JSON */ }
-    if (!r.ok) throw new Error(datos && datos.error && r.status < 500 ? datos.error : SIN_SERVIDOR);
-    pintar(datos);
-  } catch (e) {
-    msg.textContent = e.message.startsWith("Error:") ? e.message : SIN_SERVIDOR;
-    msg.hidden = false;
-  } finally {
-    boton.disabled = false;
-  }
+const $=id=>document.getElementById(id);
+const fmt=n=>Number(n).toLocaleString('en-US');
+function mostrarError(m){const e=$('mensaje-error');e.textContent=m;e.classList.remove('oculto');}
+function limpiarError(){$('mensaje-error').classList.add('oculto');}
+async function pedir(url,boton){
+  boton.disabled=true;limpiarError();
+  try{
+    const r=await fetch(url);let datos=null;
+    try{datos=await r.json();}catch(_){}
+    if(r.status>=500||datos===null){mostrarError('Error: Servidor de datos no accesible');return null;}
+    if(!r.ok){mostrarError(datos.error||'Error');return null;}
+    return datos;
+  }catch(_){mostrarError('Error: Servidor de datos no accesible');return null;}
+  finally{boton.disabled=false;}
 }
-
-function grafico(meses) {
-  const W = 760, H = 240, m = { l: 40, r: 12, t: 12, b: 34 };
-  const vals = meses.flatMap(x => [x.real, x.estimado]);
-  const max = Math.max(1, Math.ceil(Math.max(...vals) * 1.15));
-  const xs = i => m.l + (meses.length === 1 ? 0 : i * (W - m.l - m.r) / (meses.length - 1));
-  const ys = v => m.t + (H - m.t - m.b) * (1 - v / max);
-  const linea = k => meses.map((x, i) => `${i ? "L" : "M"}${xs(i).toFixed(1)},${ys(x[k]).toFixed(1)}`).join("");
-  let g = "";
-  for (let k = 0; k <= 4; k++) {
-    const v = max * k / 4, y = ys(v);
-    g += `<line x1="${m.l}" x2="${W - m.r}" y1="${y}" y2="${y}" stroke="#e6eaf0"/><text x="${m.l - 6}" y="${y + 4}" text-anchor="end">${Math.round(v)}</text>`;
-  }
-  const paso = Math.ceil(meses.length / 12);
-  meses.forEach((x, i) => { if (i % paso === 0) g += `<text x="${xs(i)}" y="${H - 12}" text-anchor="middle">${x.periodo}</text>`; });
-  return `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Tickets reales y estimados por mes">${g}
-    <path d="${linea("real")}" fill="none" stroke="var(--real)" stroke-width="2"/>
-    <path d="${linea("estimado")}" fill="none" stroke="var(--est)" stroke-width="2" stroke-dasharray="5 3"/></svg>`;
+function dibujar(filas){
+  const W=1040,H=240,L=40,R=1010,T=15,B=205,max=Math.max(4,...filas.flatMap(f=>[f.real,f.estimado]))*1.1,n=Math.max(filas.length-1,1);
+  const X=i=>L+i*(R-L)/n,Y=v=>B-(v/max)*(B-T);
+  const pr=filas.map((f,i)=>X(i)+','+Y(f.real)).join(' '),pe=filas.map((f,i)=>X(i)+','+Y(f.estimado)).join(' ');
+  const eje=filas.map((f,i)=>i%Math.ceil(filas.length/12)===0?`<text x="${X(i)}" y="${B+18}" font-size="11" fill="#5b6783" text-anchor="middle">${f.periodo}</text>`:'').join('');
+  $('p1-grafico').innerHTML=`<svg width="${W}" height="${H+20}" id="p1-svg"><line x1="${L}" x2="${R}" y1="${B}" y2="${B}" stroke="#c4ccdb"/>${eje}<polyline points="${pr}" fill="none" stroke="#1f4e79" stroke-width="2"/><polyline points="${pe}" fill="none" stroke="#d35400" stroke-width="2" stroke-dasharray="5 3"/></svg><div style="font-size:11px;color:#5b6783"><span style="color:#1f4e79">━</span> Real &nbsp; <span style="color:#d35400">╍</span> Estimado RLM</div>`;
 }
-
-function pintarProyeccion(d) {
-  const e = d.ecuacion;
-  $("#vista-p01").innerHTML = `
-    <div class="kpis">
-      <div class="kpi"><small>Tickets reales</small><b id="k-real">${d.total_real}</b></div>
-      <div class="kpi"><small>Tickets estimados (RLM)</small><b id="k-est">${fmt(d.total_estimado)}</b></div>
-      <div class="kpi"><small>RMSE del periodo</small><b id="k-rmse">${fmt(d.rmse, 4)}</b></div>
-      <div class="kpi"><small>MAE del periodo</small><b id="k-mae">${fmt(d.mae, 4)}</b></div>
-    </div>
-    <div class="panel"><h2>${d.modulo}: tickets reales y estimados</h2>
-      <div class="ley"><span><i style="background:var(--real)"></i>Real</span><span><i style="background:var(--est)"></i>Estimado RLM</span></div>
-      ${grafico(d.meses)}
-      <small>Ŷ = ${fmt(e.b0, 4)} + ${fmt(e.b1, 4)}·X₁ + ${fmt(e.b2, 4)}·X₂ + ${fmt(e.b3, 4)}·X₃ (ejecución vigente)</small></div>
-    <div class="panel"><table id="t-proy"><thead><tr><th>Mes</th><th>X₁ clientes</th><th>X₂ go-live previo</th><th>X₃ peso</th><th>Real</th><th>Estimado</th></tr></thead>
-      <tbody>${d.meses.map(x => `<tr><td>${x.periodo}</td><td>${x.x1}</td><td>${x.x2}</td><td>${x.x3}</td><td>${x.real}</td><td>${fmt(x.estimado)}</td></tr>`).join("")}</tbody></table></div>`;
+async function consultarP1(){
+  const q=`modulo=${$('p1-modulo').value}&desde=${$('p1-desde').value}&hasta=${$('p1-hasta').value}`;
+  const d=await pedir('/api/proyeccion?'+q,$('p1-consultar'));if(!d)return;
+  $('p1-real').textContent=fmt(d.real_total);$('p1-est').textContent=d.estimado_total.toFixed(2);$('p1-rmse').textContent=d.rmse.toFixed(4);$('p1-mae').textContent=d.mae.toFixed(4);
+  $('p1-titulo').textContent=d.modulo+': tickets reales y estimados';$('p1-eq').textContent=d.ecuacion;
+  $('p1-tabla').querySelector('tbody').innerHTML=d.filas.map(f=>`<tr><td>${f.periodo}</td><td>${f.real}</td><td>${f.estimado.toFixed(2)}</td></tr>`).join('');dibujar(d.filas);
 }
-
-function pintarSla(d) {
-  $("#vista-p02").innerHTML = `
-    <div class="kpis">
-      <div class="kpi"><small>Tickets (${d.horas_limite} h de plazo)</small><b id="k-total">${d.total}</b></div>
-      <div class="kpi"><small><span class="sem Verde"></span>Verde (&lt; 70 % del plazo)</small><b id="k-verde">${d.verde}</b></div>
-      <div class="kpi"><small><span class="sem Ámbar"></span>Ámbar (70 % a 100 %)</small><b id="k-ambar">${d.ambar}</b></div>
-      <div class="kpi"><small><span class="sem Rojo"></span>Rojo (plazo vencido)</small><b id="k-rojo">${d.rojo}</b></div>
-      <div class="kpi"><small>Cumplimiento del SLA</small><b id="k-cumple">${fmt(d.cumplimiento)} %</b></div>
-      <div class="kpi"><small>Bono devengado</small><b id="k-bono">S/ ${fmt(d.bono_soles)}</b></div>
-    </div>
-    <div class="panel"><h2>Últimos 15 tickets</h2><table id="t-sla"><thead><tr><th>Ticket</th><th>Creación</th><th>Prioridad</th><th>Horas</th><th>Semáforo</th></tr></thead>
-      <tbody>${d.ultimos.map(t => `<tr><td>${t.id}</td><td>${t.fecha}</td><td>${t.prioridad}</td><td>${fmt(t.horas, 1)}</td><td><span class="sem ${t.semaforo}"></span>${t.semaforo}</td></tr>`).join("")}</tbody></table></div>`;
+const COL={Verde:'#2e7d32','Ámbar':'#e08e0b',Rojo:'#c62828'};
+async function consultarP2(){
+  const d=await pedir(`/api/sla?tipo=${encodeURIComponent($('p2-tipo').value)}&prioridad=${encodeURIComponent($('p2-prioridad').value)}`,$('p2-consultar'));if(!d)return;
+  $('p2-l-total').textContent=`Tickets (${d.plazo_horas} h de plazo)`;$('p2-total').textContent=fmt(d.clasificados);$('p2-verde').textContent=fmt(d.verde);$('p2-ambar').textContent=fmt(d.ambar);$('p2-rojo').textContent=fmt(d.rojo);$('p2-cumpl').textContent=d.cumplimiento.toFixed(2)+' %';
+  $('p2-tabla').querySelector('tbody').innerHTML=d.ultimos.map(t=>`<tr><td>${t.ticket}</td><td>${t.creacion}</td><td>${t.prioridad}</td><td>${t.horas.toFixed(1)}</td><td><span class="dot" style="background:${COL[t.semaforo]}"></span>${t.semaforo}</td></tr>`).join('');
 }
-
-function pintarEjec(d) {
-  const v = d.vigente;
-  $("#vista-p03").innerHTML = `
-    <div class="panel"><h2>Ejecuciones del modelo</h2><table id="t-ejec"><thead><tr><th>Id</th><th>Marca de tiempo</th><th>Algoritmo</th><th>Datos</th><th>Semilla</th><th>Partición</th><th>SHA-256 (12)</th></tr></thead>
-      <tbody>${d.ejecuciones.map(r => `<tr><td>${r.id}</td><td>${r.marca_tiempo}</td><td>${r.version_algoritmo}</td><td>${r.version_datos}</td><td>${r.semilla}</td><td>${r.particion}</td><td><code>${r.sha256_dataset}</code></td></tr>`).join("")}</tbody></table>
-      <small>Coeficientes vigentes: β₀ = ${fmt(v.b0, 4)}, β₁ = ${fmt(v.b1, 4)}, β₂ = ${fmt(v.b2, 4)}, β₃ = ${fmt(v.b3, 4)}</small></div>
-    <div class="panel"><h2>Última carga del ETL</h2><table id="t-limp"><thead><tr><th>Regla</th><th>Registros</th></tr></thead>
-      <tbody>${d.limpieza.map(r => `<tr><td>${r.regla}</td><td>${r.registros.toLocaleString("es-PE")}</td></tr>`).join("")}</tbody></table></div>`;
+async function consultarP3(){
+  const d=await pedir('/api/ejecuciones',$('p3-actualizar'));if(!d)return;
+  $('p3-ejecuciones').querySelector('tbody').innerHTML=d.ejecuciones.map(e=>`<tr><td>${e.id}</td><td>${e.marca_tiempo}</td><td>${e.algoritmo}</td><td>${e.datos}</td><td>${e.semilla}</td><td>${e.particion}</td><td>${e.sha}</td></tr>`).join('');
+  const c=d.coeficientes;$('p3-coef').textContent=`Coeficientes vigentes: β₀ = ${c.b0.toFixed(4)}, β₁ = ${c.b1.toFixed(4)}, β₂ = ${c.b2.toFixed(4)}, β₃ = ${c.b3.toFixed(4)}`.replace('= -','= −');
+  $('p3-carga').querySelector('tbody').innerHTML=d.carga.map(r=>`<tr><td>${r.regla}</td><td style="text-align:right">${fmt(r.registros)}</td></tr>`).join('');
 }
-
-$("#btn-proyeccion").addEventListener("click", e => {
-  const q = new URLSearchParams({ modulo: $("#f-modulo").value, desde: $("#f-desde").value, hasta: $("#f-hasta").value });
-  consultar(e.currentTarget, $("#msg-p01"), "/api/proyeccion?" + q, pintarProyeccion);
-});
-$("#btn-sla").addEventListener("click", e => {
-  const q = new URLSearchParams({ tipo_contrato: $("#f-tipo").value, prioridad: $("#f-prio").value });
-  consultar(e.currentTarget, $("#msg-p02"), "/api/sla?" + q, pintarSla);
-});
-$("#btn-ejec").addEventListener("click", e => consultar(e.currentTarget, $("#msg-p03"), "/api/ejecuciones", pintarEjec));
-
-// Catálogos iniciales
-(async () => {
-  try {
-    const d = await (await fetch("/api/modulos")).json();
-    $("#f-modulo").innerHTML = d.modulos.map(m => `<option value="${m.id}">${m.nombre}</option>`).join("");
-    const op = d.periodos.map(p => `<option>${p}</option>`).join("");
-    $("#f-desde").innerHTML = op; $("#f-hasta").innerHTML = op;
-    $("#f-desde").value = d.periodos[0]; $("#f-hasta").value = d.periodos[d.periodos.length - 1];
-    document.body.dataset.listo = "1";
-  } catch (_) {
-    $("#msg-p01").textContent = SIN_SERVIDOR; $("#msg-p01").hidden = false;
-  }
+document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('on',x===b));
+  ['p1','p2','p3'].forEach(p=>$(p).classList.toggle('oculto',p!==b.dataset.tab));limpiarError();
+  if(b.dataset.tab==='p2'&&$('p2-total').textContent==='–')consultarP2();
+  if(b.dataset.tab==='p3'&&!$('p3-ejecuciones').querySelector('tbody').children.length)consultarP3();});
+$('p1-consultar').onclick=consultarP1;$('p2-consultar').onclick=consultarP2;$('p3-actualizar').onclick=consultarP3;
+(async function(){
+  try{
+    const d=await (await fetch('/api/modulos')).json();
+    $('version').textContent=`Prototipo de verificación v${d.version} · datos de la BD CFR (semilla 2026)`;
+    $('p1-modulo').innerHTML=d.modulos.map(m=>`<option value="${m.id}">${m.nombre}</option>`).join('');
+    const op=d.periodos.map(p=>`<option>${p}</option>`).join('');$('p1-desde').innerHTML=op;$('p1-hasta').innerHTML=op;
+    $('p1-hasta').value=d.periodos[d.periodos.length-1];
+    const fe=d.modulos.find(m=>m.nombre.includes('Facturación electrónica'));if(fe)$('p1-modulo').value=fe.id;
+    consultarP1();
+  }catch(_){mostrarError('Error: Servidor de datos no accesible');}
 })();
-</script>
-</body>
-</html>
+</script></body></html>

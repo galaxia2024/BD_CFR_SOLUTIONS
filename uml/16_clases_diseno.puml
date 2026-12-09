@@ -1,15 +1,10 @@
 @startuml
-!include estilo_rose.iuml
-skinparam linetype ortho
+title Diagrama de clases de diseño
 package "etl (T-SQL)" {
   class ProcesoETL {
     +extraer(desde: DATETIME): int
     +limpiar(): ResumenLimpieza
     +cargar(): int
-  }
-  class ReglaLimpieza {
-    +tipo: string
-    +aplicar(): int
   }
   class LogCarga {
     +idCarga: int
@@ -20,6 +15,47 @@ package "etl (T-SQL)" {
     +imputados: int
     +estado: string
   }
+  class ReglaLimpieza {
+    +tipo: string
+    +aplicar(): int
+  }
+}
+package "persistencia (DW_CFR_BI)" {
+  class FactTicket {
+    +horasResolucion: decimal
+    +cumpleSLA: bool
+    +escalado: bool
+    +cerradoPorAbandono: bool
+    +sinCierre: bool
+  }
+  class FactDemandaModuloMes {
+    +yTickets: int
+    +x1ClientesActivos: int
+    +x2GoLiveMesAnterior: int
+    +x3PesoModulo: int
+  }
+  class DimConsultor { +skConsultor: int }
+  class DimSLA {
+    +skSLA: int
+    +tipoContrato: string
+    +prioridad: string
+    +horasLimite: int
+  }
+  class DimCliente {
+    +skCliente: int
+    +tipoContrato: string
+    +ruc: string(15)
+    +mesAlta: int
+    +mesBaja: int
+  }
+  class DimModulo {
+    +skModulo: int
+    +pesoProductividad: int
+  }
+  class DimTiempo {
+    +skTiempo: int
+    +fecha: date
+  }
 }
 package "modelo (Python)" {
   class ModeloRLM {
@@ -27,10 +63,6 @@ package "modelo (Python)" {
     +coeficientes: float[4]
     +ajustar(X: float[][], y: float[]): void
     +predecir(X: float[][]): float[]
-  }
-  class EvaluadorModelo {
-    +rmse(y: float[], yHat: float[]): float
-    +mae(y: float[], yHat: float[]): float
   }
   class EjecucionModelo {
     +idEjecucion: string
@@ -46,57 +78,24 @@ package "modelo (Python)" {
     +skModulo: int
     +yEstimada: float
   }
-}
-package "persistencia (DW_CFR_BI)" {
-  class DimCliente {
-    +skCliente: int
-    +tipoContrato: string
-    +mesAlta: int
-    +mesBaja: int
-  }
-  class DimConsultor {
-    +skConsultor: int
-  }
-  class DimModulo {
-    +skModulo: int
-    +pesoProductividad: int
-  }
-  class DimSLA {
-    +skSLA: int
-    +tipoContrato: string
-    +prioridad: string
-    +horasLimite: int
-  }
-  class DimTiempo {
-    +skTiempo: int
-    +fecha: date
-  }
-  class FactTicket {
-    +horasResolucion: decimal
-    +cumpleSLA: bool
-    +escalado: bool
-    +cerradoPorAbandono: bool
-  }
-  class FactDemandaModuloMes {
-    +yTickets: int
-    +x1ClientesActivos: int
-    +x2GoLiveMesAnterior: int
-    +x3PesoModulo: int
+  class EvaluadorModelo {
+    +rmse(y: float[], yHat: float[]): float
+    +mae(y: float[], yHat: float[]): float
   }
 }
-ProcesoETL "1" *-- "3" ReglaLimpieza
 ProcesoETL ..> LogCarga : registra
+ProcesoETL *-- ReglaLimpieza
 ProcesoETL ..> FactTicket : carga
-FactTicket "0..*" --> "1" DimCliente
-FactTicket "0..*" --> "1" DimConsultor
-FactTicket "0..*" --> "1" DimModulo
-FactTicket "0..*" --> "1" DimSLA
-FactTicket "0..*" --> "1" DimTiempo
-FactDemandaModuloMes "0..*" --> "1" DimModulo
-FactDemandaModuloMes "0..*" --> "1" DimTiempo
+FactTicket --> DimConsultor
+FactTicket --> DimSLA
+FactTicket --> DimCliente
+FactTicket --> DimModulo
+FactTicket --> DimTiempo
+FactDemandaModuloMes --> DimModulo
+FactDemandaModuloMes --> DimTiempo
 FactDemandaModuloMes ..> FactTicket : agrega
 ModeloRLM ..> FactDemandaModuloMes : lee
-ModeloRLM ..> EvaluadorModelo : usa
 ModeloRLM ..> EjecucionModelo : registra
 EjecucionModelo "1" *-- "0..*" PrediccionModuloMes
+ModeloRLM ..> EvaluadorModelo : usa
 @enduml

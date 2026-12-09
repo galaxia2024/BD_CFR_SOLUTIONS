@@ -1,0 +1,9 @@
+Hipótesis,Indicador,Valor
+H1,Tickets inconsistentes en origen (%),0.59
+H1,Tickets inconsistentes en el almacén (%),0.0
+H1,Decisión,Se rechaza H0
+H2,Casos de prueba,133
+H2,Media de d (tickets^2),6.2374
+H2,Estadístico t,5.115
+H2,Valor p (unilateral),5.40e-07
+H2,Decisión,Se rechaza H0

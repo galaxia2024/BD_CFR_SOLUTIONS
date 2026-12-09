@@ -1,0 +1,10 @@
+Tipo_Contrato,Prioridad,Horas_Limite
+Contrato,Alta,24
+Contrato,Media,24
+Contrato,Baja,24
+Bolsa de horas,Alta,48
+Bolsa de horas,Media,48
+Bolsa de horas,Baja,48
+Cotización,Alta,72
+Cotización,Media,72
+Cotización,Baja,72

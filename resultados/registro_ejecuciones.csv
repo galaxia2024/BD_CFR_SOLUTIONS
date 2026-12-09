@@ -1,0 +1,2 @@
+id_ejecucion,marca_tiempo,version_algoritmo,semilla,datos,particion,lambda_ridge,beta0,beta1,beta2,beta3,rmse_prueba,mae_prueba,sha256_dataset,python,sistema
+EJ-20261207-124849,2026-12-07T12:48:49,1.0.0,2026,BD CFR,"entrenamiento t<=29 (551 casos), prueba t>=30 (133 casos)",0.01,-3.208670974603229,0.5857358364063028,-0.09336238685886511,0.17588601532566922,2.7430769726385056,2.231189792745124,f6df4b119550,3.12.3,Linux
